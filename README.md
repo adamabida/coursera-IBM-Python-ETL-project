@@ -15,4 +15,4 @@ This project extracts market capitalization data of the largest banks from Wikip
 3. Load results into CSV and SQLite database
 
 ## How to Run
-python your_script_name.py
+python banks_project.py
